@@ -99,7 +99,6 @@ body {
   letter-spacing: -0.03em;
   color: var(--text-white);
   max-width: 100%;
-  text-transform: lowercase;
 }
 
 .hero-title .highlight {
